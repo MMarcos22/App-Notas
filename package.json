@@ -1,0 +1,25 @@
+{
+  "name": "notas-rapidas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.cjs",
+    "build": "nuxt build",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@vite-pwa/nuxt": "^1.0.7",
+    "h3": "1.15.4",
+    "idb-keyval": "^6.2.2",
+    "nuxt": "3.13.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vue-tsc": "^2.1.6"
+  },
+  "overrides": {
+    "unimport": "3.11.0",
+    "@rollup/plugin-node-resolve": "15.2.3"
+  }
+}
